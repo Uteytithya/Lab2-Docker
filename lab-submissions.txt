@@ -1,0 +1,44 @@
+***
+Part 1: Containerize an application
+- In order to containerize an application, first we build the docker image of application. After that, we can run the docker container to open up a application.
+
+  docker run -d -p 127.0.0.1:3000:3000 getting-started 
+
+the command above run the container in detached mode with publishing port between host and container with the name at the end.
+***
+
+***
+Part 2: Update the application
+This section talks about how to update the application itself in the container which steps contained:
+- update the code
+- stop and remove old image
+- build new image
+- run new image
+So, you must always build new image to make it having the latest changes.
+***
+
+***
+Part 3: Share the application
+Using dockerhub, we can publish our container to our own hub and can even try to pull your image from another system.
+***
+
+***
+Part 4: Persist the DB
+With containers, you can also make a database in it to persist data within application container too
+***
+
+***
+Part 5: Use bind mounts
+You can also mount your directory on the host into the container's file system, so you can directly change the contents inside the container within the host
+***
+
+***
+Part 6: Multi-container apps
+Now, you can seperate the container for its own uses and allows it to connect each other by networking between both container to each other environment variables
+***
+
+***
+Part 7: Use Docker Compose
+Docker compose is use for manage your multi-container app by creating a YAML file that contains all the configuration of the multiple container and be able to build and run all those container with one setup file and a docker compose command 
+***
+
